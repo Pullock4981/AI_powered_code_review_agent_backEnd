@@ -12,8 +12,8 @@ app.use(cors());
 app.use(express.json());
 app.use('/uploads', express.static('uploads'));
 
-// Routes (will be added later)
-// app.use('/api/reviews', require('./routes/reviewRoutes'));
+// Routes
+app.use('/api/reviews', require('./routes/reviewRoutes'));
 
 // Basic route
 app.get('/', (req, res) => {
