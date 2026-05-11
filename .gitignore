@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Temporary storage for code review
+temp_repos/
+uploads/
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS related files
+.DS_Store
+Thumbs.db
